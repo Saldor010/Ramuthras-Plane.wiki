@@ -1,1 +1,1 @@
-Welcome to the Ramuthras-Plane wiki!
+Welcome to the Ramuthra's Plane wiki! I'll be updating this semi-frequently whenever new stuff is added during updates.
